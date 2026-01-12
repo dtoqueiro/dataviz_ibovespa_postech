@@ -3,7 +3,8 @@ name = "desafio-04-dataviz"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.13"
+license = "MIT"
 dependencies = [
     "matplotlib>=3.10.8",
     "numpy>=2.4.1",
